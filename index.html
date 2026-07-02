@@ -1,0 +1,585 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wellness and Meditation Centre | Guided Meditation, Mindfulness and Holistic Well-Being</title>
+    <meta name="description" content="Discover a peaceful Wellness and Meditation Centre offering guided meditation, breathwork, mindfulness programs, stress relief sessions, emotional wellness, and holistic healing practices for a calmer and more balanced life.">
+    <meta name="keywords" content="wellness centre, meditation centre, guided meditation, mindfulness practice, stress relief, emotional wellness, holistic healing, breathwork, inner peace">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet">
+    
+    <!-- CSS Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+    
+    <!-- PWA Metadata -->
+    <link rel="manifest" href="manifest.json">
+    <meta name="theme-color" content="#8A2BE2">
+    <link rel="apple-touch-icon" href="icon-192.png">
+</head>
+<body>
+    <!-- Top announcement/breathing bar -->
+    <div class="announcement-bar">
+        <span>Take a moment to pause. Deep breath in, slow breath out.</span>
+    </div>
+
+    <!-- Header Navigation -->
+    <header class="main-header">
+        <div class="header-container">
+            <a href="#" class="logo" id="header-logo">
+                <svg class="logo-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                    <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+                    <path d="M12 6c-3.31 0-6 2.69-6 6 0 2.21 1.79 4 4 4 1.1 0 2-.9 2-2h2c0 1.1.9 2 2 2 2.21 0 4-1.79 4-4 0-3.31-2.69-6-6-6z"/>
+                </svg>
+                <span class="logo-text">Sunya</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#about">About</a>
+                <a href="#offerings">Offerings</a>
+                <a href="#programs">Programs</a>
+                <a href="#benefits">Benefits</a>
+                <a href="#testimonials">Experiences</a>
+                <a href="#contact" class="btn-nav">Join a Session</a>
+                <a href="https://docs.google.com/forms/d/e/1FAIpQLScZ4MuofZ5OUjb12o5NLHFc2dMrW4VXodYXzOoq2aX7UfPnJg/viewform?usp=dialog" target="_blank" rel="noopener noreferrer" class="btn-nav-primary">Register Now</a>
+            </nav>
+
+            <button class="mobile-nav-toggle" aria-label="Toggle navigation">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="hero-bg-bloom"></div>
+        <div class="hero-container">
+            <div class="hero-content">
+                <span class="hero-tagline">Welcome to Sunya Wellness</span>
+                <h1 class="hero-title">Find Your Calm. <br><span class="highlight">Reconnect With Yourself.</span></h1>
+                <p class="hero-subtitle">
+                    In the middle of a fast, noisy, and stressful world, your mind deserves a peaceful space to pause, breathe, and return to balance.
+                </p>
+                <div class="hero-cta-group">
+                    <a href="#interactive-breathing" class="btn-primary">Begin Your Journey</a>
+                    <a href="#programs" class="btn-secondary">Explore Our Programs</a>
+                </div>
+                
+                <!-- Quick Mini-Widget: Soundscape Ambient Generator (inside left column) -->
+                <div class="hero-widget-card glass">
+                    <div class="widget-header">
+                        <h4>Ambient Soundscape</h4>
+                        <span class="pulse-indicator"></span>
+                    </div>
+                    <p>Create a peaceful background environment right now.</p>
+                    <div class="ambient-controls">
+                        <button class="btn-ambient" id="ambient-btn" data-playing="false">
+                            <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+                            <svg class="icon-pause hidden" viewBox="0 0 24 24" fill="currentColor"><path d="M6 19h4V5H6v14zm8-14v14h4V5h-4z"/></svg>
+                            Play Healing Tone
+                        </button>
+                        <div class="volume-slider-container">
+                            <svg class="icon-volume" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M11 5L6 9H2v6h4l5 4V5zM15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
+                            <input type="range" id="ambient-volume" min="0" max="1" step="0.05" value="0.5">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Hero Image Wrapper (right column) -->
+            <div class="hero-image-wrapper">
+                <div class="hero-image-bloom"></div>
+                <div class="hero-image-frame glass">
+                    <img src="hero.jpg" alt="A peaceful home setting showing a woman relaxing, holding a mug next to a smart speaker playing calm soundscapes." class="hero-image">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about-section">
+        <div class="section-container">
+            <div class="about-grid">
+                <div class="about-image-container">
+                    <div class="about-bloom"></div>
+                    <div class="image-frame">
+                        <img src="about.png" alt="A serene meditation sanctuary with soft lavender cushions and warm sunset lighting" class="about-image">
+                    </div>
+                    <div class="stat-badge glass">
+                        <span class="stat-number">10k+</span>
+                        <span class="stat-label">Paths Guided</span>
+                    </div>
+                </div>
+                <div class="about-content">
+                    <span class="section-tag">About Our Centre</span>
+                    <h2 class="section-title">A peaceful space to pause, breathe, and return to balance.</h2>
+                    <p class="about-desc">
+                        Our Wellness and Meditation Centre is created with one simple purpose: to help people live with more peace, clarity, and emotional balance.
+                    </p>
+                    <p class="about-desc">
+                        We offer a calm and supportive environment where individuals can learn practical meditation techniques, mindful breathing, stress-relief practices, and simple wellness routines that can be applied in everyday life.
+                    </p>
+                    <p class="about-desc-strong">
+                        Our approach blends ancient wisdom with modern wellness needs. We believe meditation is not only about sitting silently; it is about learning how to live with awareness, patience, acceptance, and inner stability.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Breathing Section -->
+    <section id="interactive-breathing" class="breathing-section">
+        <div class="section-container">
+            <div class="breathing-header">
+                <span class="section-tag">Interactive Experience</span>
+                <h2 class="section-title">Take A Mindful Minute</h2>
+                <p class="section-subtitle">Use this interactive guide to synchronize your breath. Let go of tension with each expansion.</p>
+            </div>
+            
+            <div class="breathing-container glass">
+                <div class="breathing-circle-outer">
+                    <div class="breathing-circle-inner" id="breathing-bubble"></div>
+                    <div class="breathing-text" id="breathing-instruction">Press Start to Begin</div>
+                </div>
+                
+                <div class="breathing-controls">
+                    <button class="btn-primary" id="breathing-control-btn">Start Breathing Exercise</button>
+                    <div class="breathing-cycle-counter">Cycle: <span id="cycle-count">0</span>/4</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offerings Section -->
+    <section id="offerings" class="offerings-section">
+        <div class="section-container">
+            <div class="section-header-center">
+                <span class="section-tag">Our Offerings</span>
+                <h2 class="section-title">Nurturing Mind, Body, & Spirit</h2>
+                <p class="section-subtitle">Explore our diverse sessions tailored to support your personal transition to calm and mindfulness.</p>
+            </div>
+
+            <div class="offerings-grid">
+                <!-- Guided Meditation -->
+                <div class="offering-card glass">
+                    <div class="offering-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 8v8M8 12h8"/></svg>
+                    </div>
+                    <h3>Guided Meditation Sessions</h3>
+                    <p>Experience peaceful guided meditation practices that help calm your thoughts, relax your body, and bring clarity to your mind.</p>
+                </div>
+
+                <!-- Breathwork Practices -->
+                <div class="offering-card glass">
+                    <div class="offering-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 12m-9 0a9 9 0 1 0 18 0a9 9 0 1 0 -18 0"/><path d="M12 3a9 9 0 0 0-9 9h9z"/></svg>
+                    </div>
+                    <h3>Breathwork Practices</h3>
+                    <p>Learn simple breathing techniques to release stress, improve focus, and bring emotional balance.</p>
+                </div>
+
+                <!-- Mindfulness Programs -->
+                <div class="offering-card glass">
+                    <div class="offering-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                    </div>
+                    <h3>Mindfulness Programs</h3>
+                    <p>Develop awareness in your daily life through mindful living practices that help you stay present, grounded, and centered.</p>
+                </div>
+
+                <!-- Stress Relief -->
+                <div class="offering-card glass">
+                    <div class="offering-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4.5 16.5c1.5-1.5 3-3 5.5-3s4 1.5 5.5 3M8 9a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3zm8 0a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3z"/></svg>
+                    </div>
+                    <h3>Stress Relief and Relaxation</h3>
+                    <p>Our stress-relief sessions are designed to help you release mental pressure, reduce emotional heaviness, and restore inner calm.</p>
+                </div>
+
+                <!-- Wellness Workshops -->
+                <div class="offering-card glass">
+                    <div class="offering-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2M9 7a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm14 14v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                    </div>
+                    <h3>Wellness Workshops</h3>
+                    <p>Join interactive workshops on meditation, emotional wellness, self-awareness, conscious living, and holistic health.</p>
+                </div>
+
+                <!-- Personal Guidance -->
+                <div class="offering-card glass">
+                    <div class="offering-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 10c-4.42 0-8 2.24-8 5v5h16v-5c0-2.76-3.58-5-8-5z"/></svg>
+                    </div>
+                    <h3>Personal Guidance</h3>
+                    <p>Receive individual support based on your personal wellness needs, lifestyle, and meditation journey.</p>
+                </div>
+
+                <!-- Group Meditation -->
+                <div class="offering-card glass">
+                    <div class="offering-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="7" r="4"/><path d="M6 21v-2a4 4 0 0 1 4-4h4a4 4 0 0 1 4 4v2"/></svg>
+                    </div>
+                    <h3>Group Meditation</h3>
+                    <p>Practice in a peaceful group environment that creates collective energy, discipline, and motivation.</p>
+                </div>
+
+                <!-- Online & Offline -->
+                <div class="offering-card glass">
+                    <div class="offering-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+                    </div>
+                    <h3>Online and Offline Programs</h3>
+                    <p>Choose from flexible online and in-person wellness programs designed to fit into your daily routine.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="why-choose-us-section">
+        <div class="section-container">
+            <div class="why-grid">
+                <div class="why-content">
+                    <span class="section-tag">Our Foundations</span>
+                    <h2 class="section-title">Why Choose Our Centre</h2>
+                    <p class="section-subtitle">We emphasize accessibility, safety, and a grounded holistic integration into your daily life.</p>
+                    
+                    <div class="why-points">
+                        <div class="why-point">
+                            <div class="point-number">01</div>
+                            <div class="point-text">
+                                <h4>A Peaceful and Supportive Space</h4>
+                                <p>Our centre provides a calm environment where you can feel safe, relaxed, and supported.</p>
+                            </div>
+                        </div>
+                        <div class="why-point">
+                            <div class="point-number">02</div>
+                            <div class="point-text">
+                                <h4>Simple and Practical Techniques</h4>
+                                <p>We teach meditation and wellness practices that are easy to understand and simple to follow.</p>
+                            </div>
+                        </div>
+                        <div class="why-point">
+                            <div class="point-number">03</div>
+                            <div class="point-text">
+                                <h4>Holistic Approach</h4>
+                                <p>We focus on the complete well-being of the mind, body, emotions, and inner self.</p>
+                            </div>
+                        </div>
+                        <div class="why-point">
+                            <div class="point-number">04</div>
+                            <div class="point-text">
+                                <h4>Suitable for Beginners</h4>
+                                <p>No prior meditation experience is required. You can begin exactly where you are.</p>
+                            </div>
+                        </div>
+                        <div class="why-point">
+                            <div class="point-number">05</div>
+                            <div class="point-text">
+                                <h4>Personalized Attention</h4>
+                                <p>Every person’s wellness journey is different. Our guidance is designed to support your individual needs.</p>
+                            </div>
+                        </div>
+                        <div class="why-point">
+                            <div class="point-number">06</div>
+                            <div class="point-text">
+                                <h4>Experienced Guidance</h4>
+                                <p>Our sessions are led with care, awareness, and a deep understanding of meditation and wellness practices.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="why-image-card">
+                    <div class="glass-overlay">
+                        <div class="overlay-quote">
+                            "Deep breathing is our love letter to ourselves."
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Programs Section -->
+    <section id="programs" class="programs-section">
+        <div class="section-container">
+            <div class="section-header-center">
+                <span class="section-tag">Structured Journeys</span>
+                <h2 class="section-title">Our Specialized Programs</h2>
+                <p class="section-subtitle">Select a path that resonates with your current state and step into a structured guided program.</p>
+            </div>
+
+            <div class="programs-grid">
+                <div class="program-card">
+                    <div class="program-badge">Popular</div>
+                    <h3>Beginner Meditation Program</h3>
+                    <p>A gentle introduction to meditation for those who are starting their journey.</p>
+                    <a href="#contact" class="btn-text" data-program="Beginner Meditation Program">Inquire Program &rarr;</a>
+                </div>
+
+                <div class="program-card">
+                    <h3>Guided Meditation Program</h3>
+                    <p>Relax deeply and experience inner stillness through step-by-step guided meditation.</p>
+                    <a href="#contact" class="btn-text" data-program="Guided Meditation Program">Inquire Program &rarr;</a>
+                </div>
+
+                <div class="program-card">
+                    <h3>Stress Management Program</h3>
+                    <p>Learn how to manage stress, overthinking, emotional pressure, and mental fatigue.</p>
+                    <a href="#contact" class="btn-text" data-program="Stress Management Program">Inquire Program &rarr;</a>
+                </div>
+
+                <div class="program-card">
+                    <h3>Mindful Living Program</h3>
+                    <p>Bring awareness, calmness, and clarity into your daily routine.</p>
+                    <a href="#contact" class="btn-text" data-program="Mindful Living Program">Inquire Program &rarr;</a>
+                </div>
+
+                <div class="program-card">
+                    <h3>Emotional Wellness Program</h3>
+                    <p>Understand your emotions, release inner heaviness, and develop emotional balance.</p>
+                    <a href="#contact" class="btn-text" data-program="Emotional Wellness Program">Inquire Program &rarr;</a>
+                </div>
+
+                <div class="program-card">
+                    <h3>Breathwork and Relaxation Program</h3>
+                    <p>Use the power of conscious breathing to relax the nervous system and improve inner stability.</p>
+                    <a href="#contact" class="btn-text" data-program="Breathwork and Relaxation Program">Inquire Program &rarr;</a>
+                </div>
+
+                <div class="program-card">
+                    <h3>Corporate Wellness Program</h3>
+                    <p>Support workplace well-being through meditation, mindfulness, stress relief, and focus-building sessions.</p>
+                    <a href="#contact" class="btn-text" data-program="Corporate Wellness Program">Inquire Program &rarr;</a>
+                </div>
+
+                <div class="program-card">
+                    <h3>Spiritual Wellness Program</h3>
+                    <p>Explore deeper self-awareness, inner connection, and conscious living.</p>
+                    <a href="#contact" class="btn-text" data-program="Spiritual Wellness Program">Inquire Program &rarr;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Benefits Section -->
+    <section id="benefits" class="benefits-section">
+        <div class="section-container">
+            <div class="benefits-grid">
+                <div class="benefits-content">
+                    <span class="section-tag">Scientific & Personal Growth</span>
+                    <h2 class="section-title">The Benefits of Regular Practice</h2>
+                    <p class="benefits-lead">Wellness is not a one-time activity. It is a way of living with more awareness, balance, and inner strength.</p>
+                    
+                    <ul class="benefits-list">
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Feel calmer and more relaxed</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Reduce stress and mental pressure</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Improve focus and concentration</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Sleep better & wake up refreshed</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Manage emotions with more awareness</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Develop inner clarity and stability</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Build patience, acceptance, and self-control</span>
+                        </li>
+                        <li>
+                            <svg class="check-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
+                            <span>Feel more connected with yourself</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="benefits-visual">
+                    <div class="lotus-flower-container">
+                        <!-- Premium clean SVG lotus vector -->
+                        <svg class="lotus-svg" viewBox="0 0 100 100" fill="none">
+                            <path d="M50 15 C52 35 48 35 50 85 C52 35 48 35 50 15 Z" fill="#8A2BE2" opacity="0.8"/>
+                            <path d="M50 35 C65 45 68 55 85 65 C68 70 58 75 50 85 C58 75 68 70 85 65 Z" fill="#9370DB" opacity="0.6"/>
+                            <path d="M50 35 C35 45 32 55 15 65 C32 70 42 75 50 85 C42 75 32 70 15 65 Z" fill="#9370DB" opacity="0.6"/>
+                            <path d="M50 45 C75 55 70 65 95 80 C70 80 60 82 50 85 C60 82 70 80 95 80 Z" fill="#DDA0DD" opacity="0.7"/>
+                            <path d="M50 45 C25 55 30 65 5 80 C30 80 40 82 50 85 C40 82 30 80 5 80 Z" fill="#DDA0DD" opacity="0.7"/>
+                        </svg>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section id="testimonials" class="testimonials-section">
+        <div class="section-container">
+            <div class="section-header-center">
+                <span class="section-tag">Shared Experiences</span>
+                <h2 class="section-title">Stories of Transformation</h2>
+                <p class="section-subtitle">Real feedback from individuals who stepped into a calmer headspace with Sunya.</p>
+            </div>
+
+            <div class="testimonials-slider-container">
+                <div class="testimonials-track" id="testimonials-track">
+                    <div class="testimonial-slide active">
+                        <p class="testimonial-quote">"I arrived feeling incredibly overwhelmed with work stress and mental fatigue. The guided meditation and personal breathing guidance helped me reset. I slept soundly for the first time in months."</p>
+                        <h5 class="testimonial-author">Sarah M.</h5>
+                        <span class="testimonial-role">Corporate Program Attendee</span>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <p class="testimonial-quote">"Learning meditation here was so direct and simple. They don't use complex rules. Just breath, awareness, and slowing down. It has truly helped my daily anxiety."</p>
+                        <h5 class="testimonial-author">David K.</h5>
+                        <span class="testimonial-role">Beginner Meditation Graduate</span>
+                    </div>
+
+                    <div class="testimonial-slide">
+                        <p class="testimonial-quote">"The atmosphere of the centre itself brings an immediate calm. Every session feels like a safe harbor. Highly recommend the stress management program."</p>
+                        <h5 class="testimonial-author">Elena R.</h5>
+                        <span class="testimonial-role">Mindful Living Practise member</span>
+                    </div>
+                </div>
+
+                <div class="slider-dots" id="slider-dots">
+                    <span class="dot active" data-index="0"></span>
+                    <span class="dot" data-index="1"></span>
+                    <span class="dot" data-index="2"></span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action Section -->
+    <section class="cta-section">
+        <div class="cta-bg-glow"></div>
+        <div class="section-container cta-container glass">
+            <h2>A Space to Pause, Breathe, and Begin Again</h2>
+            <p>You do not need to wait for life to become perfect to feel peaceful. Take the first step toward a calmer mind, a lighter heart, and a more balanced life.</p>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn-primary">Join a Session Today</a>
+                <a href="#programs" class="btn-secondary-light">Start Your Practice</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact-section">
+        <div class="section-container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <span class="section-tag">Get In Touch</span>
+                    <h2 class="section-title">Begin Your Journey</h2>
+                    <p class="contact-lead">Have questions or want to register? Drop us a line, and we will guide you to the right session.</p>
+                    
+                    <div class="info-details">
+                        <div class="info-item">
+                            <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                            <div>
+                                <h5>Call or Text</h5>
+                                <p>+1 (555) 321-4567</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            <div>
+                                <h5>Send an Email</h5>
+                                <p>peace@sattvawellness.org</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <svg class="info-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            <div>
+                                <h5>Visit Our Sanctuary</h5>
+                                <p>108 Lotus Valley Road, Peace Haven</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container glass">
+                    <form id="wellness-contact-form" class="contact-form">
+                        <div class="form-row">
+                            <div class="form-group">
+                                <label for="name">Your Name</label>
+                                <input type="text" id="name" name="name" required placeholder="John Doe">
+                            </div>
+                        </div>
+                        <div class="form-row split">
+                            <div class="form-group">
+                                <label for="email">Email Address</label>
+                                <input type="email" id="email" name="email" required placeholder="john@example.com">
+                            </div>
+                            <div class="form-group">
+                                <label for="phone">Phone Number</label>
+                                <input type="tel" id="phone" name="phone" placeholder="+1 (555) 000-0000">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="program">Preferred Program</label>
+                            <select id="program" name="program">
+                                <option value="General Inquiry">Select a program (Optional)</option>
+                                <option value="Beginner Meditation Program">Beginner Meditation Program</option>
+                                <option value="Guided Meditation Program">Guided Meditation Program</option>
+                                <option value="Stress Management Program">Stress Management Program</option>
+                                <option value="Mindful Living Program">Mindful Living Program</option>
+                                <option value="Emotional Wellness Program">Emotional Wellness Program</option>
+                                <option value="Breathwork and Relaxation Program">Breathwork and Relaxation Program</option>
+                                <option value="Corporate Wellness Program">Corporate Wellness Program</option>
+                                <option value="Spiritual Wellness Program">Spiritual Wellness Program</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="4" required placeholder="How can we help you step into balance?"></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary btn-block" id="form-submit-btn">Send Message</button>
+                        <div id="form-feedback" class="form-feedback hidden"></div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="section-container">
+            <div class="footer-bottom">
+                <p>&copy; 2026 Sunya Wellness and Meditation Centre. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JS Scripts -->
+    <script src="app.js"></script>
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then(reg => console.log('Service Worker registered.'))
+                    .catch(err => console.log('Service Worker registration failed.', err));
+            });
+        }
+    </script>
+</body>
+</html>

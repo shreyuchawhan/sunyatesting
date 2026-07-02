@@ -1,0 +1,24 @@
+{
+  "name": "Sunya Wellness and Meditation Centre",
+  "short_name": "Sunya",
+  "description": "Discover guided meditation, breathwork, and mindfulness programs for a calmer life.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#f8f8fc",
+  "theme_color": "#8A2BE2",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
+    }
+  ]
+}
